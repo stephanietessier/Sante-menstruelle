@@ -1,0 +1,28 @@
+user_id,date,cycle_day,cycle_length,flow_level,pain_level,mood,sleep_hours,stress_level,notes
+local_001,2026-01-03,1,29,heavy,7,tired,6.1,6,Crampes fortes le matin
+local_001,2026-01-04,2,29,medium,5,calm,7.2,4,Bouillotte utile
+local_001,2026-01-05,3,29,light,3,better,7.8,3,Marche légère
+local_001,2026-01-31,1,28,medium,6,anxious,5.9,7,Journée stressante
+local_001,2026-02-01,2,28,medium,4,calm,7.0,5,Repos
+local_001,2026-02-28,1,30,heavy,8,tired,5.5,8,Douleur intense
+local_001,2026-03-01,2,30,medium,6,low,6.3,6,Besoin de repos
+local_001,2026-03-30,1,27,medium,5,calm,7.1,4,Cycle plus court
+local_001,2026-04-26,1,31,light,4,good,8.0,3,Symptômes modérés
+local_001,2026-04-27,2,31,medium,5,tired,6.8,5,Fatigue
+local_002,2026-01-10,1,35,heavy,9,low,4.9,8,Douleur très forte
+local_002,2026-01-11,2,35,heavy,8,low,5.4,7,Saignements abondants
+local_002,2026-02-14,1,36,medium,6,anxious,6.0,7,Cycle long
+local_002,2026-03-21,1,34,medium,5,calm,7.0,5,Respiration utile
+local_002,2026-04-24,1,37,heavy,7,tired,5.7,7,Cycle très long
+local_003,2026-01-06,1,24,light,3,good,8.2,2,Peu de douleur
+local_003,2026-01-30,1,25,medium,4,calm,7.6,3,Cycle court
+local_003,2026-02-24,1,24,medium,5,tired,6.9,4,Fatigue légère
+local_003,2026-03-19,1,23,light,2,good,8.1,2,RAS
+local_003,2026-04-11,1,24,medium,4,calm,7.3,3,Léger inconfort
+local_004,2026-01-15,1,29,medium,6,anxious,5.8,8,Stress élevé
+local_004,2026-02-13,1,29,medium,5,calm,6.5,6,Hydratation aidante
+local_004,2026-03-14,1,30,heavy,7,tired,5.5,8,Douleur et fatigue
+local_004,2026-04-13,1,29,medium,5,better,7.0,5,Sommeil meilleur
+local_005,2026-01-20,1,42,heavy,8,low,5.0,7,Cycle très long
+local_005,2026-03-03,1,41,medium,7,tired,5.8,6,Irrégularité
+local_005,2026-04-13,1,39,medium,6,calm,6.4,5,Cycle long
