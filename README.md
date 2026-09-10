@@ -1,4 +1,4 @@
-# IA pour la santé menstruelle — projet éthique, inclusif et local
+# IA pour la santé menstruelle - projet éthique, inclusif et local
 
 Ce projet est un prototype éducatif d’assistant IA pour accompagner les cycles, douleurs et besoins menstruels, avec une approche inclusive et respectueuse des données.
 
